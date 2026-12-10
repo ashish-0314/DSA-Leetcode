@@ -8,11 +8,11 @@ public:
         int n = operations.size();
 
         for(int i=0;i<n;i++){
-            if(mp.find(operations[i][0]) != mp.end()){
+            
                 int idx = mp[operations[i][0]];
                 mp.erase(operations[i][0]);
                 mp[operations[i][1]] = idx;
-            }
+            
         }
 
         vector<int> ans(nums.size());
